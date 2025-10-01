@@ -7,3 +7,4 @@
 - generic pictures take a moment to load in unlike original site
 	* solved
 
+- bug to
